@@ -22,7 +22,6 @@ function App() {
   const [showScare, setShowScare] = useState<boolean>(false);
 
   const winner = calculateWinner(board);
-  const isDraw = !winner && board.every((square) => square !== null);
 
   const startRitual = () => {
     scareAudio.play().then(() => {
